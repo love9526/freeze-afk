@@ -1,0 +1,124 @@
+[04:42:41] ========================================================
+[04:42:41] FreezeHost AFK 修复版 v2.9 - 实例 #0
+[04:42:41] Token: NDIxODYxND...7Fit0
+[04:42:41] 代理顺序: ['direct', 'warp'] TRY_SOLVE=False RUSH_AFK_ON_FAIL=True UC_CDP=False
+[04:42:41] ========================================================
+[04:42:41] 启动浏览器…（代理: 直连，实例 1/8）
+[04:42:49] 打开 FreezeHost…
+[04:43:15] 无服务条款弹窗
+[04:43:17] 当前地址: https://free.freezehost.pro/
+[04:43:17] 登录 OK！
+[04:43:17] 
+[04:43:17] === Session #1（浏览器实例 1）===
+[04:43:17] 加载 /earn…
+[04:43:38] 反广告拦截绕过已注入
+[04:43:38]   [页面状态 earn加载后] {"url":"chrome-error://chromewebdata/","title":"free.freezehost.pro","text":"This site can’t be reached Check if there is a typo in free.freezehost.pro. DNS_PROBE_FINISHED_NXDOMAIN Reload","iframes":[],"start_afk":false,"login_btn":false,"cf":false,"adb":false,"adb_active":false,"adb_flag":false,"ws":-1,"buttons":["Reload|#reload-button|.blue-button text-button"],"links":[]}
+[04:43:38] 代理连接失败（chrome-error 页）→ 本轮判代理死亡
+[04:43:38] 代理连接失败 → 代理失效: 直连 -> socks5://127.0.0.1:40000
+[04:43:38] 浏览器重建 1/8（代理失效: 直连 -> socks5://127.0.0.1:40000）…
+[04:43:46] 启动浏览器…（代理: socks5://127.0.0.1:40000，实例 2/8）
+[04:43:47] 打开 FreezeHost…
+[04:44:12] 无服务条款弹窗
+[04:44:14] 当前地址: https://free.freezehost.pro/
+[04:44:14] 登录 OK！
+[04:44:14] 
+[04:44:14] === Session #2（浏览器实例 2）===
+[04:44:14] 加载 /earn…
+[04:44:35] 反广告拦截绕过已注入
+[04:44:35]   [页面状态 earn加载后] {"url":"chrome-error://chromewebdata/","title":"free.freezehost.pro","text":"No internet There is something wrong with the proxy server, or the address is incorrect. Try: Contacting the system admin Checking the proxy address ERR_PROXY_CONNECTION_FAILED Details","iframes":[],"start_afk":false,"login_btn":false,"cf":false,"adb":false,"adb_active":false,"adb_flag":false,"ws":-1,"buttons":["Details|#details-button|.secondary-button text-button\n           "],"links":["Checking the proxy addres|#buttons"]}
+[04:44:35] 代理连接失败（chrome-error 页）→ 本轮判代理死亡
+[04:44:35] 代理连接失败 → 代理失效: socks5://127.0.0.1:40000 -> 直连
+[04:44:36] 浏览器重建 2/8（代理失效: socks5://127.0.0.1:40000 -> 直连）…
+[04:44:44] 启动浏览器…（代理: 直连，实例 3/8）
+[04:44:45] 打开 FreezeHost…
+[04:45:10] 无服务条款弹窗
+[04:45:12] 当前地址: https://free.freezehost.pro/
+[04:45:12] 登录 OK！
+[04:45:12] 
+[04:45:12] === Session #3（浏览器实例 3）===
+[04:45:12] 加载 /earn…
+[04:45:33] 反广告拦截绕过已注入
+[04:45:33]   [页面状态 earn加载后] {"url":"chrome-error://chromewebdata/","title":"free.freezehost.pro","text":"This site can’t be reached Check if there is a typo in free.freezehost.pro. DNS_PROBE_FINISHED_NXDOMAIN Reload","iframes":[],"start_afk":false,"login_btn":false,"cf":false,"adb":false,"adb_active":false,"adb_flag":false,"ws":-1,"buttons":["Reload|#reload-button|.blue-button text-button"],"links":[]}
+[04:45:33] 代理连接失败（chrome-error 页）→ 本轮判代理死亡
+[04:45:33] 代理连接失败 → 代理失效: 直连 -> socks5://127.0.0.1:40000
+[04:45:34] 浏览器重建 3/8（代理失效: 直连 -> socks5://127.0.0.1:40000）…
+[04:45:42] 启动浏览器…（代理: socks5://127.0.0.1:40000，实例 4/8）
+[04:45:42] 打开 FreezeHost…
+[04:46:08] 无服务条款弹窗
+[04:46:10] 当前地址: https://free.freezehost.pro/
+[04:46:10] 登录 OK！
+[04:46:10] 
+[04:46:10] === Session #4（浏览器实例 4）===
+[04:46:10] 加载 /earn…
+[04:46:31] 反广告拦截绕过已注入
+[04:46:31]   [页面状态 earn加载后] {"url":"chrome-error://chromewebdata/","title":"free.freezehost.pro","text":"No internet There is something wrong with the proxy server, or the address is incorrect. Try: Contacting the system admin Checking the proxy address ERR_PROXY_CONNECTION_FAILED Details","iframes":[],"start_afk":false,"login_btn":false,"cf":false,"adb":false,"adb_active":false,"adb_flag":false,"ws":-1,"buttons":["Details|#details-button|.secondary-button text-button\n           "],"links":["Checking the proxy addres|#buttons"]}
+[04:46:31] 代理连接失败（chrome-error 页）→ 本轮判代理死亡
+[04:46:31] 代理连接失败 → 代理失效: socks5://127.0.0.1:40000 -> 直连
+[04:46:31] 浏览器重建 4/8（代理失效: socks5://127.0.0.1:40000 -> 直连）…
+[04:46:39] 启动浏览器…（代理: 直连，实例 5/8）
+[04:46:40] 打开 FreezeHost…
+[04:47:05] 无服务条款弹窗
+[04:47:07] 当前地址: https://free.freezehost.pro/
+[04:47:07] 登录 OK！
+[04:47:07] 
+[04:47:07] === Session #5（浏览器实例 5）===
+[04:47:07] 加载 /earn…
+[04:47:29] 反广告拦截绕过已注入
+[04:47:29]   [页面状态 earn加载后] {"url":"chrome-error://chromewebdata/","title":"free.freezehost.pro","text":"This site can’t be reached Check if there is a typo in free.freezehost.pro. DNS_PROBE_FINISHED_NXDOMAIN Reload","iframes":[],"start_afk":false,"login_btn":false,"cf":false,"adb":false,"adb_active":false,"adb_flag":false,"ws":-1,"buttons":["Reload|#reload-button|.blue-button text-button"],"links":[]}
+[04:47:29] 代理连接失败（chrome-error 页）→ 本轮判代理死亡
+[04:47:29] 代理连接失败 → 代理失效: 直连 -> socks5://127.0.0.1:40000
+[04:47:29] 浏览器重建 5/8（代理失效: 直连 -> socks5://127.0.0.1:40000）…
+[04:47:37] 启动浏览器…（代理: socks5://127.0.0.1:40000，实例 6/8）
+[04:47:38] 打开 FreezeHost…
+[04:48:03] 无服务条款弹窗
+[04:48:05] 当前地址: https://free.freezehost.pro/
+[04:48:05] 登录 OK！
+[04:48:05] 
+[04:48:05] === Session #6（浏览器实例 6）===
+[04:48:05] 加载 /earn…
+[04:48:26] 反广告拦截绕过已注入
+[04:48:26]   [页面状态 earn加载后] {"url":"chrome-error://chromewebdata/","title":"free.freezehost.pro","text":"No internet There is something wrong with the proxy server, or the address is incorrect. Try: Contacting the system admin Checking the proxy address ERR_PROXY_CONNECTION_FAILED Details","iframes":[],"start_afk":false,"login_btn":false,"cf":false,"adb":false,"adb_active":false,"adb_flag":false,"ws":-1,"buttons":["Details|#details-button|.secondary-button text-button\n           "],"links":["Checking the proxy addres|#buttons"]}
+[04:48:26] 代理连接失败（chrome-error 页）→ 本轮判代理死亡
+[04:48:26] 代理连接失败 → 代理失效: socks5://127.0.0.1:40000 -> 直连
+[04:48:27] 浏览器重建 6/8（代理失效: socks5://127.0.0.1:40000 -> 直连）…
+[04:48:35] 启动浏览器…（代理: 直连，实例 7/8）
+[04:48:35] 打开 FreezeHost…
+[04:49:01] 无服务条款弹窗
+[04:49:03] 当前地址: https://free.freezehost.pro/
+[04:49:03] 登录 OK！
+[04:49:03] 
+[04:49:03] === Session #7（浏览器实例 7）===
+[04:49:03] 加载 /earn…
+[04:49:24] 反广告拦截绕过已注入
+[04:49:24]   [页面状态 earn加载后] {"url":"chrome-error://chromewebdata/","title":"free.freezehost.pro","text":"This site can’t be reached Check if there is a typo in free.freezehost.pro. DNS_PROBE_FINISHED_NXDOMAIN Reload","iframes":[],"start_afk":false,"login_btn":false,"cf":false,"adb":false,"adb_active":false,"adb_flag":false,"ws":-1,"buttons":["Reload|#reload-button|.blue-button text-button"],"links":[]}
+[04:49:24] 代理连接失败（chrome-error 页）→ 本轮判代理死亡
+[04:49:24] 代理连接失败 → 代理失效: 直连 -> socks5://127.0.0.1:40000
+[04:49:25] 浏览器重建 7/8（代理失效: 直连 -> socks5://127.0.0.1:40000）…
+[04:49:33] 启动浏览器…（代理: socks5://127.0.0.1:40000，实例 8/8）
+[04:49:33] 打开 FreezeHost…
+[04:49:59] 无服务条款弹窗
+[04:50:01] 当前地址: https://free.freezehost.pro/
+[04:50:01] 登录 OK！
+[04:50:01] 
+[04:50:01] === Session #8（浏览器实例 8）===
+[04:50:01] 加载 /earn…
+[04:50:22] 反广告拦截绕过已注入
+[04:50:22]   [页面状态 earn加载后] {"url":"chrome-error://chromewebdata/","title":"free.freezehost.pro","text":"No internet There is something wrong with the proxy server, or the address is incorrect. Try: Contacting the system admin Checking the proxy address ERR_PROXY_CONNECTION_FAILED Details","iframes":[],"start_afk":false,"login_btn":false,"cf":false,"adb":false,"adb_active":false,"adb_flag":false,"ws":-1,"buttons":["Details|#details-button|.secondary-button text-button\n           "],"links":["Checking the proxy addres|#buttons"]}
+[04:50:22] 代理连接失败（chrome-error 页）→ 本轮判代理死亡
+[04:50:22] 代理连接失败 → 代理失效: socks5://127.0.0.1:40000 -> 直连
+[04:50:22] 浏览器重建 8/8（代理失效: socks5://127.0.0.1:40000 -> 直连）…
+[04:50:30] 启动浏览器…（代理: 直连，实例 9/8）
+[04:50:31] 打开 FreezeHost…
+[04:50:56] 无服务条款弹窗
+[04:50:58] 当前地址: https://free.freezehost.pro/
+[04:50:58] 登录 OK！
+[04:50:58] 
+[04:50:58] === Session #9（浏览器实例 9）===
+[04:50:58] 加载 /earn…
+[04:51:20] 反广告拦截绕过已注入
+[04:51:20]   [页面状态 earn加载后] {"url":"chrome-error://chromewebdata/","title":"free.freezehost.pro","text":"This site can’t be reached Check if there is a typo in free.freezehost.pro. DNS_PROBE_FINISHED_NXDOMAIN Reload","iframes":[],"start_afk":false,"login_btn":false,"cf":false,"adb":false,"adb_active":false,"adb_flag":false,"ws":-1,"buttons":["Reload|#reload-button|.blue-button text-button"],"links":[]}
+[04:51:20] 代理连接失败（chrome-error 页）→ 本轮判代理死亡
+[04:51:20] 代理连接失败 → 代理失效: 直连 -> socks5://127.0.0.1:40000
+[04:51:20] 浏览器重建 9/8（代理失效: 直连 -> socks5://127.0.0.1:40000）…
+[04:51:28] 浏览器重建次数超过上限（8），结束
+[04:51:28] 运行结束！
